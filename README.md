@@ -185,7 +185,7 @@ extract_aspect_clauses("Camera is great but battery is bad")
 
 ## Dataset
 
-Flipkart product reviews from Kaggle (//www.kaggle.comhttps/datasets/niraliivaghani/flipkart-product-customer-reviews-dataset
+Flipkart product reviews from Kaggle (https://www.kaggle.com/datasets/niraliivaghani/flipkart-product-customer-reviews-dataset
  author: niraliivaghani), collected by scraping Flipkart.
 
 | Column | Meaning |
@@ -266,4 +266,4 @@ Python, pandas, NumPy, scikit-learn, NLTK, matplotlib, seaborn, Streamlit, Jupyt
 
 ## Acknowledgements
 
-- Dataset: //www.kaggle.comhttps/datasets/niraliivaghani/flipkart-product-customer-reviews-dataset(author: niraliivaghani).
+- Dataset: https://www.kaggle.com/datasets/niraliivaghani/flipkart-product-customer-reviews-dataset(author: niraliivaghani).
