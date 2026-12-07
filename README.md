@@ -266,4 +266,4 @@ Python, pandas, NumPy, scikit-learn, NLTK, matplotlib, seaborn, Streamlit, Jupyt
 
 ## Acknowledgements
 
-- Dataset: https://www.kaggle.com/datasets/niraliivaghani/flipkart-product-customer-reviews-dataset(author: niraliivaghani).
+- Dataset: https://www.kaggle.com/datasets/niraliivaghani/flipkart-product-customer-reviews-dataset (author: niraliivaghani).
